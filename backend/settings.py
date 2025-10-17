@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-pc_^!cnt0=lq&$m$p1xp)j+j#w(w)8mu7-7=_ja=$9tgw9&!5=
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['13.60.47.181', 'localhost', '127.0.0.1']
 
 
 # Application definition
@@ -136,7 +136,13 @@ STATIC_URL = 'static/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:3000",  # will be React later
+    "http://localhost:3000",
+    "http://13.60.47.181:3000",
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    "http://13.60.47.181",
+    "http://localhost",
 ]
 
 REST_FRAMEWORK = {
